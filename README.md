@@ -66,3 +66,17 @@ A refactor of JetBoom's [boorutagparser](https://github.com/JetBoom/boorutagpars
 Adds checkboxes to the post history page (`/post_versions`) to add or remove a single tag on the selected posts, leaving every other tag alone. Useful for undoing one bad tag from a user's edits without undoing the rest of each edit. The tag box is prefilled from the current search.
 
 [Install](https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/mass-tag-edit.user.js)
+
+### Blacklist 2
+
+An adopted version of hdk5's Blacklist 2. Extends Danbooru's blacklist with most of the search syntax: `and`/`or`, `-` and `~`, parentheses, wildcards and the `rating`, `score`, `tagcount`, `uploaderid`, `status`, `has`, `is` and `vote` metatags. Ranges work like in searches (`score:<5`, `score:5..10`, `score:5,7..9`, `tagcount:>=30`). `vote` only works where vote buttons are shown.
+
+Example rules:
+
+```
+(blonde_hair blue_eyes) or (red_hair green_eyes)
+*_(cosplay) -is:sfw
+tagcount:<5 score:<0
+```
+
+[Install](https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/blacklist-2.user.js)
