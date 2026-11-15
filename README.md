@@ -61,3 +61,8 @@ Hides Pixiv artworks from blocked users or with blocked tags. Adds a "Block" but
 A refactor of JetBoom's [boorutagparser](https://github.com/JetBoom/boorutagparser/). Copies the current post's tags and rating to the clipboard on most boorus and nhentai, ready to import into Hydrus or another booru. Copy tags from the userscript menu or with a shortcut (`]` by default). Change the shortcut and other options from the userscript menu.
 
 [Install](https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/booru-tag-parser.user.js)
+### Mass Tag Edit (Post Versions)
+
+Adds checkboxes to the post history page (`/post_versions`) to add or remove a single tag on the selected posts, leaving every other tag alone. Useful for undoing one bad tag from a user's edits without undoing the rest of each edit. The tag box is prefilled from the current search.
+
+[Install](https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/mass-tag-edit.user.js)
