@@ -67,6 +67,12 @@ Adds checkboxes to the post history page (`/post_versions`) to add or remove a s
 
 [Install](https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/mass-tag-edit.user.js)
 
+### Mass Tag Edit (Comments)
+
+Adds checkboxes to the comments page (`/comments`) to add or remove tags on the selected posts, leaving every other tag alone. Enter one or more tags, prefixing a tag with `-` to remove it. The tag box is prefilled with the first tag the current search excludes, so searching for `-real_world_location` prefills `real_world_location`.
+
+[Install](https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/mass-tag-edit-comments.user.js)
+
 ### Blacklist 2
 
 An adopted version of hdk5's Blacklist 2. Extends Danbooru's blacklist with most of the search syntax: `and`/`or`, `-` and `~`, parentheses, wildcards and the `rating`, `score`, `tagcount`, `uploaderid`, `status`, `has`, `is` and `vote` metatags. Ranges work like in searches (`score:<5`, `score:5..10`, `score:5,7..9`, `tagcount:>=30`). `vote` only works where vote buttons are shown.
