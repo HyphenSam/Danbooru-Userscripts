@@ -1,3 +1,3 @@
 #!/bin/sh
-npx --no-install biome lint --staged --no-errors-on-unmatched || exit 1
+npx --no-install biome lint --staged --no-errors-on-unmatched --diagnostic-level=error || exit 1
 node scripts/check-userscripts.mjs

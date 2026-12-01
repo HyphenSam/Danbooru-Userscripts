@@ -95,7 +95,7 @@ A modified version of medamayaki's userscript that shows a slideshow summary of 
 
 ## Development
 
-Run `npm install` once after cloning. It installs Biome and sets `core.hooksPath` so the pre-commit hook in `.githooks` runs. The hook lints staged files with Biome and checks every userscript's metadata: `@updateURL` and `@downloadURL` must point at this repo, and a changed script needs a new `@version`, or userscript managers won't offer the update.
+Run `npm install` once after cloning. It installs Biome and sets `core.hooksPath` so the pre-commit hook in `.githooks` runs. The hook lints staged files with Biome, showing errors only, and checks every userscript's metadata: `@updateURL` and `@downloadURL` must point at this repo, and a changed script needs a new `@version`, or userscript managers won't offer the update.
 
 - `npm run lint` lints everything and checks the metadata of staged scripts.
 - `npm test` tests the metadata check.
