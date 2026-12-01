@@ -92,3 +92,10 @@ tagcount:<5 score:<0
 A modified version of medamayaki's userscript that shows a slideshow summary of the posts you uploaded this year: total and deleted uploads, top copyrights, characters and artists, your most upvoted post, rating and hair colour breakdowns, and a summary card you can download as an image. Adds a "Resume" link to the main menu in December and January.
 
 [Install](https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/danbooru-year-resume.user.js)
+
+## Development
+
+Run `npm install` once after cloning. It installs Biome and sets `core.hooksPath` so the pre-commit hook in `.githooks` runs. The hook lints staged files with Biome and checks every userscript's metadata: `@updateURL` and `@downloadURL` must point at this repo, and a changed script needs a new `@version`, or userscript managers won't offer the update.
+
+- `npm run lint` lints everything and checks the metadata of staged scripts.
+- `npm test` tests the metadata check.

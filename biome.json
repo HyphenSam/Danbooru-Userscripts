@@ -1,0 +1,24 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+  "formatter": { "enabled": false },
+  "linter": {
+    "rules": {
+      "correctness": { "noUndeclaredVariables": "error" },
+      "suspicious": { "noRedundantUseStrict": "off" }
+    }
+  },
+  "javascript": {
+    "globals": [
+      "GM_addStyle",
+      "GM_addValueChangeListener",
+      "GM_getValue",
+      "GM_registerMenuCommand",
+      "GM_setClipboard",
+      "GM_setValue",
+      "unsafeWindow",
+      "Danbooru",
+      "html2canvas"
+    ]
+  }
+}

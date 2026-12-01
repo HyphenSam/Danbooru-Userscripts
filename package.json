@@ -1,0 +1,12 @@
+{
+  "name": "danbooru-userscripts",
+  "private": true,
+  "scripts": {
+    "prepare": "git config core.hooksPath .githooks",
+    "lint": "biome lint && node scripts/check-userscripts.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9"
+  }
+}
