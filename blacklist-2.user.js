@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Danbooru - Blacklist 2
 // @namespace    blacklist2
-// @version      1.1
+// @version      1.2
 // @description  Extends Danbooru's blacklist with search syntax: and/or, parentheses, wildcards and metatags
 // @author       hdk5 & HyphenSam
 // @match        *://*.donmai.us/*
@@ -418,6 +418,7 @@
         zeroOrMore(parse) {
             const results = [];
             let result;
+            // biome-ignore lint/suspicious/noAssignInExpressions: assign-and-test loop
             while ((result = this.backtrack(parse)) !== null) {
                 results.push(result);
             }

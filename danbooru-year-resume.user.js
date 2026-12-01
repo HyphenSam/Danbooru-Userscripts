@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Danbooru Year Resume
 // @namespace    http://tampermonkey.net/
-// @version      1.1
+// @version      1.2
 // @description  Generate a summary of the posts you uploaded to danbooru during the year
 // @author       medamayaki & HyphenSam
 // @match        *://danbooru.donmai.us/*
@@ -259,7 +259,7 @@
             cleanArtists: {},
             hairColors: {}
         };
-        Object.keys(HAIR_COLOR_MAP).forEach(k => stats.hairColors[k] = 0);
+        Object.keys(HAIR_COLOR_MAP).forEach(k => { stats.hairColors[k] = 0; });
 
         posts.forEach(p => {
             if (p.is_deleted) stats.deleted++; else stats.active++;
@@ -452,7 +452,7 @@
         const topHair1 = hairStats[0];
         const name1 = topHair1[0].replace('_', ' ').toUpperCase();
         const color1 = HAIR_COLOR_MAP[topHair1[0]] || '#FFF';
-        let totalHairCount = 0; hairStats.forEach(h => totalHairCount += h[1]);
+        const totalHairCount = hairStats.reduce((sum, h) => sum + h[1], 0);
         let multiBarHTML = '';
         if (totalHairCount > 0) {
             hairStats.forEach(h => {
@@ -538,7 +538,7 @@
 
     function showSlide(index) {
         if (index >= slides.length) return;
-        slides.forEach(s => s.classList.remove('active'));
+        slides.forEach(s => { s.classList.remove('active'); });
         document.querySelectorAll('.dbr-progress-fill').forEach((f, i) => { if (i < index) f.style.width = '100%'; else f.style.width = '0%'; });
         currentSlide = index;
         slides[index].classList.add('active');

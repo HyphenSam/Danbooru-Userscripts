@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         AI Check (Modified)
 // @namespace    http://tampermonkey.net/
-// @version      2026-10-04
+// @version      2026-12-02
 // @updateURL    https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/ai-check.user.js
 // @downloadURL  https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/ai-check.user.js
 // @description  Spy check!
@@ -16,7 +16,7 @@
 
     async function process() {
         const tag = document.querySelector("#post_tag_string").value;
-        if (tag == "") return;
+        if (tag === "") return;
         document.querySelector("#aic").innerText = " - Loading...";
         const resp = await fetch(`https://danbooru.donmai.us/posts.json?tags=${encodeURIComponent(tag)}`, {
             method: 'get',
