@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Danbooru - Quick Detailed Rejection
 // @namespace    http://tampermonkey.net/
-// @version      1.1
+// @version      1.2
 // @description  Adds a detailed rejection button to modqueue
 // @author       HyphenSam
 // @match        *://*.donmai.us/modqueue*
@@ -18,7 +18,11 @@
     const BUTTON_CLASS = "button-outline-danger button-xs";
 
     function addDisinterestButtons() {
-        const hiddenLinks = document.querySelectorAll('a.detailed-rejection-link:not([data-disinterest-btn-added])');
+        // Newer layouts drop the class, so also match the link by URL
+        const hiddenLinks = document.querySelectorAll(
+            'a.detailed-rejection-link:not([data-disinterest-btn-added]), ' +
+            'a[href^="/post_disapprovals/new"]:not([data-disinterest-btn-added])'
+        );
 
         hiddenLinks.forEach(link => {
             link.setAttribute('data-disinterest-btn-added', 'true');
