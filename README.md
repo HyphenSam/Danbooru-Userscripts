@@ -99,6 +99,16 @@ A modified version of medamayaki's userscript that shows a slideshow summary of 
 
 [Install](https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/danbooru-year-resume.user.js)
 
+### Romanise Artist
+
+Adds buttons to the new artist page (`/artists/new`) that offer each Japanese, Chinese or Korean name in Latin letters. Clicking one puts it in the name box, and keeps the original and the suggested username as other names.
+
+- Kana follows [howto:romanize](https://danbooru.donmai.us/wiki_pages/howto:romanize), Korean the Revised Romanisation, and Chinese is pinyin without accents.
+- Kanji next to kana is left for you to fill in, since the reading of a name can't be known from its characters: `三笠える` gives `三笠_eru`, with the kanji selected to type over.
+- A name in Chinese characters alone is read as Chinese and its button says so. It may still be a Japanese name.
+
+[Install](https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/romanise-artist.user.js)
+
 ## Development
 
 Run `npm install` once after cloning. It installs Biome and sets `core.hooksPath` so the pre-commit hook in `.githooks` runs. The hook lints staged files with Biome, showing errors only, and checks every userscript's metadata: `@updateURL` and `@downloadURL` must point at this repo, and a changed script needs a new `@version`, or userscript managers won't offer the update.

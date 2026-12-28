@@ -18,7 +18,9 @@
       "GM_setValue",
       "unsafeWindow",
       "Danbooru",
-      "html2canvas"
+      "html2canvas",
+      "pinyinPro",
+      "wanakana"
     ]
   }
 }
