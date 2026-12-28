@@ -56,6 +56,12 @@ Hides Pixiv artworks from blocked users or with blocked tags. Adds a "Block" but
 
 </details>
 
+### XHS Blocklist
+
+Hides Xiaohongshu (rednote) notes from blocked users in the home feed, search results and profiles. Adds a "Block" button next to Follow buttons. Manage the blocklist or toggle filtering for the current tab from the userscript menu. The blocklist is only stored in the userscript and doesn't use the site's own block feature.
+
+[Install](https://raw.githubusercontent.com/HyphenSam/Danbooru-Userscripts/master/xhs-blocklist.user.js)
+
 ### Booru Tag Parser
 
 A refactor of JetBoom's [boorutagparser](https://github.com/JetBoom/boorutagparser/). Copies the current post's tags and rating to the clipboard on most boorus and nhentai, ready to import into Hydrus or another booru. Copy tags from the userscript menu or with a shortcut (`]` by default). Change the shortcut and other options from the userscript menu.
